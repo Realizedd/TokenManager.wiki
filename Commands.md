@@ -1,11 +1,22 @@
 <h1 align="center">Commands</h1>
 
-| Command | Description | Permission |
-| --- | --- | --- |
-| **/token** | Displays the help page. | _tokenmanager.use_ |
-| **/token [balance/bal/money] [username]** | Shows your or others balance. | _tokenmanager.use_ |
-| **/token send [username]** | Sends tokens to player with selected username. | _tokenmanager.use.send_ |
-| **/token shop [name]** | Opens the shop with selected name or the default shop if enabled in the configuration. | _tokenmanager.use.shop_ |
-| **/token shops** | Displays a list of available shops. | _tokenmanager.use.shop_ |
-| **/token top** | Displays a list of players with the most tokens. | _tokenmanager.use.top_ |
-| **/tokenmanager** | Displays the admin help page. | _tokenmanager.admin_ |
+| Command | Description |
+| --- | --- |
+| **/token or /tokens** | Displays the help page. |
+| **/token [balance \| bal \| money] [username]** | Shows your or others balance. |
+| **/token send [username]** | Sends tokens to player with selected username. |
+| **/token shop [name]** | Opens the shop with selected name or the default shop if enabled. |
+| **/token shops** | Displays a list of available shops. |
+| **/token top** | Displays a list of players with the most tokens. |
+
+## Admin Commands
+
+| Command | Description |
+| --- | --- |
+| **/tm or /tokenmanager** | Displays the help page. |
+| **/tm [add \| give] [username] [amount]** | Adds tokens to player with selected username. |
+| **/tm [remove \| delete] [username] [amount]** | Removes tokens from player with selected username. |
+| **/tm set [username] [amount]** | Set token balance of the player with selected username. |
+| **/token open [username] [shop]** | Opens the selected shop to player with selected username. |
+| **/token [reload \| rl] [Optional: Module Name] ** | Reloads all modules or a specific module if module name is selected. |
+| **/token [giveall \| sendall] [amount] ** | Adds selected amount of tokens to all online players. |
