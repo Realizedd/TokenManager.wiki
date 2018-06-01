@@ -18,5 +18,5 @@
 | **/tm [remove \| delete] [username] [amount]** | Removes tokens from player with selected username. |
 | **/tm set [username] [amount]** | Set token balance of the player with selected username. |
 | **/token open [username] [shop]** | Opens the selected shop to player with selected username. |
-| **/token [reload \| rl] [Optional: Module Name] ** | Reloads all modules or a specific module if module name is selected. |
-| **/token [giveall \| sendall] [amount] ** | Adds selected amount of tokens to all online players. |
+| **/token [reload \| rl] [Optional: Module Name]** | Reloads all modules or a specific module if module name is selected. |
+| **/token [giveall \| sendall] [amount]** | Adds selected amount of tokens to all online players. |
