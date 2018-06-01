@@ -1,3 +1,3 @@
-* [Configuration](https://github.com/RealizedMC/TokenManager/wiki/)
-* [Shop Configuration](https://github.com/RealizedMC/TokenManager/wiki/)
+* [Configuration Example](https://github.com/RealizedMC/TokenManager/blob/master/src/main/resources/config.yml)
+* [Shop Configuration Example](https://github.com/RealizedMC/TokenManager/blob/master/src/main/resources/shops.yml/)
 * [Installation](https://github.com/RealizedMC/TokenManager/wiki/)
