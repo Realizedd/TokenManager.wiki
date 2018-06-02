@@ -1,5 +1,7 @@
 <h1 align="center">Commands</h1>
 
+For command permissions, see [Permissions](https://github.com/RealizedMC/TokenManager/wiki/Permissions/).
+
 | Command | Description |
 | --- | --- |
 | **/token or /tokens** | Displays the help page. |
