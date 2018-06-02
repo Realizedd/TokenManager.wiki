@@ -33,7 +33,7 @@ items:
 permissions:
 - tokenmanager.use.testshop-1
 ```
-3. Add `-tokenmanager.use.[shop name]-[slot id]` to 'commands'. _In the example, PermissionsEx is used._
+3. Add `-tokenmanager.use.[shop name]-[slot id]` to 'commands'. In the example, **PermissionsEx** is used.
 ```yaml
 commands:
   - 'pex user %player% add -tokenmanager.use.testshop-1'
