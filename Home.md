@@ -1,5 +1,5 @@
 # TokenManager Wiki
-Welcome to the wiki of TokenManager. For more information, check the navigation bar on the right.
+Welcome to the wiki of TokenManager.
 
 ### Frequently Asked Questions
 
