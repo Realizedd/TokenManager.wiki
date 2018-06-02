@@ -16,7 +16,7 @@ A. See [Placeholders](https://github.com/RealizedMC/TokenManager/wiki/Placeholde
 
 **Q. Can I make an item only purchasable once?**
 
-Yes, you can. Follow the steps below.
+A. Yes, you can. Follow the steps below.
 
 1. Set 'use-permission: true' for the item.
 ```yaml
