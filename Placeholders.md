@@ -1,6 +1,6 @@
 ## Placeholder for [Clip's Plugins](https://www.spigotmc.org/resources/authors/clip.1001/)
 
-Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) in order to use the placeholders.
+Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to use the placeholders.
 
 | Placeholder | Description |
 |-|-|
@@ -9,7 +9,7 @@ Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeh
 
 ## Placeholder for [Maximvdw's Plugins](https://www.spigotmc.org/resources/authors/maximvdw.6687/)
 
-Make sure to download [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) in order to use the placeholders.
+Make sure to download [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) to use the placeholders.
 
 | Placeholder | Description |
 |-|-|
