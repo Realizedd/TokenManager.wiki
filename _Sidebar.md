@@ -1,3 +1,6 @@
 * [Configuration Example](https://github.com/RealizedMC/TokenManager/blob/master/src/main/resources/config.yml)
 * [Shop Configuration Example](https://github.com/RealizedMC/TokenManager/blob/master/src/main/resources/shops.yml/)
-* [Installation](https://github.com/RealizedMC/TokenManager/wiki/Installation)
+* [Commands](https://github.com/RealizedMC/TokenManager/wiki/Commands)
+* [Permissions](https://github.com/RealizedMC/TokenManager/wiki/Permissions)
+* [Placeholders](https://github.com/RealizedMC/TokenManager/wiki/Placeholders)
+* [Updating From v2](https://github.com/RealizedMC/TokenManager/wiki/Updating-From-v2)
