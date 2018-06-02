@@ -4,7 +4,7 @@ Welcome to the wiki of TokenManager. For more information, check the navigation 
 ### Frequently Asked Questions
 
 ***
-**Q. How do I show my token balance in FeatherBoard or any other MVdW's plugins?**
+**Q. How do I show my token balance in FeatherBoard or any other Maximvdw's plugins?**
 
 A. See [Placeholders](https://github.com/RealizedMC/TokenManager/wiki/).
 ***
