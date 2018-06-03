@@ -19,6 +19,7 @@ For command permissions, see [Permissions](https://github.com/RealizedMC/TokenMa
 | **/tm [add \| give] [username] [amount]** | Adds tokens to player with selected username. |
 | **/tm [remove \| delete] [username] [amount]** | Removes tokens from player with selected username. |
 | **/tm set [username] [amount]** | Set token balance of the player with selected username. |
-| **/token open [username] [shop]** | Opens the selected shop to player with selected username. |
-| **/token [reload \| rl] [Optional: Module Name]** | Reloads all modules or a specific module if module name is selected. |
-| **/token [giveall \| sendall] [amount]** | Adds selected amount of tokens to all online players. |
+| **/tm open [username] [shop]** | Opens the selected shop to player with selected username. |
+| **/tm [giveall \| sendall] [amount]** | Adds selected amount of tokens to all online players. |
+| **/tm [reload \| rl] [Optional: Module Name]** | Reloads all modules or a specific module if module name is selected. |
+| **/tm transfer** | Transfers all data from data.yml to the MySQL database. |
