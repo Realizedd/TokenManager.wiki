@@ -11,7 +11,7 @@ Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeh
 
 Make sure to download [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) to use the placeholders.
 
-Note: If your placeholders aren't working, try updating MVdWPlaceholderAPI and Featherboard  to the latest version.
+If your placeholders aren't working, try updating MVdWPlaceholderAPI and Featherboard  to the latest version._
 
 | Placeholder | Description |
 |-|-|
