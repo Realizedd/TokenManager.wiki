@@ -1,7 +1,7 @@
 # Command permissions
 | Permission | Command |
 | ---------- | ------- |
-| tokenmanager.use | /token balance |
+| tokenmanager.use | /token |
 | tokenmanager.use.send  | /token send |
 | tokenmanager.use.shop    | /token [shop \| shops]  |
 | tokenmanager.use.top | /token top |
