@@ -18,7 +18,7 @@ A. See [Placeholders](https://github.com/RealizedMC/TokenManager/wiki/Placeholde
 
 A. Yes, you can. Follow the steps below.
 
-1. Set 'use-permission: true' for the item.
+1. Set `use-permission: true` for the item.
 ```yaml
 items:
   '1':
