@@ -6,12 +6,12 @@ Welcome to the wiki of TokenManager.
 ***
 **Q. How do I show my token balance in FeatherBoard or any other Maximvdw's plugins?**
 
-A. See [Placeholders](https://github.com/RealizedMC/TokenManager/wiki/Placeholders).
+A. See [Placeholders](https://github.com/Realizedd/TokenManager/wiki/Placeholders).
 ***
 
 **Q. How do I show my token balance in DeluxeChat or any other Clip's plugins?**
 
-A. See [Placeholders](https://github.com/RealizedMC/TokenManager/wiki/Placeholders).
+A. See [Placeholders](https://github.com/Realizedd/TokenManager/wiki/Placeholders).
 ***
 
 **Q. Can I make an item only purchasable once?**
