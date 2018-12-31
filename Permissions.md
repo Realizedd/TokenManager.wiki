@@ -2,9 +2,12 @@
 | Permission | Command |
 | ---------- | ------- |
 | tokenmanager.use | /token |
+| tokenmanager.use.balance.others | /token balance [username] |
 | tokenmanager.use.send  | /token send |
 | tokenmanager.use.shop    | /token [shop \| shops]  |
 | tokenmanager.use.top | /token top |
+| tokenmanager.use.sell | /token sell |
+| tokenmanager.use.worth | /token worth |
 | tokenmanager.admin | /tm |
 
 # Other permissions
