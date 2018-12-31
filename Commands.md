@@ -10,6 +10,8 @@ For command permissions, see [Permissions](https://github.com/Realizedd/TokenMan
 | **/token shop [name]** | Opens the shop with selected name or the default shop if enabled. |
 | **/token shops** | Displays a list of available shops. |
 | **/token top** | Displays a list of players with the most tokens. |
+| **/token sell** | Sells your held item for amount of tokens defined in **worth.yml**. |
+| **/token worth** | Displays how much your held item is worth. |
 
 ## Admin Commands
 
