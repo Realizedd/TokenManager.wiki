@@ -7,7 +7,9 @@
 | tokenmanager.use.shop    | /token [shop \| shops]  |
 | tokenmanager.use.top | /token top |
 | tokenmanager.use.sell | /token sell |
+| tokenmanager.use.sell.all | /token sell all |
 | tokenmanager.use.worth | /token worth |
+| tokenmanager.use.worth.all | /token worth all |
 | tokenmanager.admin | /tm |
 
 # Other permissions
