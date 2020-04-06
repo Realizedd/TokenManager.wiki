@@ -4,9 +4,12 @@ Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeh
 
 | Placeholder | Description |
 |-|-|
-| %tm_tokens% | Displays the comma-separated token balance. |
-| %tm_tokens_formatted% | Displays the formatted token balance. (Example: 1200000 tokens -> 1.2M tokens) |
-| %tm_tokens_raw% | Displays the raw token balance. |
+| %tm_tokens% | Displays the raw token balance. |
+| %tm_tokens_commas% | Displays the comma-separated token balance. (Ex: 1000 tokens -> 1,000 tokens) |
+| %tm_tokens_formatted% | Displays the formatted token balance. (Ex: 1200000 tokens -> 1.2M tokens) |
+| %tm_rank% | Displays your position on **/token top**. |
+| %tm_top_name_[position]% | Displays the name of the player at the selected position on **/token top**. |
+| %tm_top_tokens_[position]% | Displays the token balance of the player at the selected position on **/token top**. |
 
 ## Placeholder for [Maximvdw's Plugins](https://www.spigotmc.org/resources/authors/maximvdw.6687/)
 
@@ -16,6 +19,9 @@ _If your placeholders aren't working, try updating MVdWPlaceholderAPI and Feathe
 
 | Placeholder | Description |
 |-|-|
-| {tm_tokens} | Displays the comma-separated token balance. |
-| {tm_tokens_formatted} | Displays the formatted token balance. (Example: 1200000 tokens -> 1.2M tokens) |
-| {tm_tokens_raw} | Displays the raw token balance. |
+| {tm_tokens} | Displays the raw token balance. |
+| {tm_tokens_commas} | Displays the comma-separated token balance. (Ex: 1000 tokens -> 1,000 tokens) |
+| {tm_tokens_formatted} | Displays the formatted token balance. (Ex: 1200000 tokens -> 1.2M tokens) |
+| {tm_rank} | Displays your position on **/token top**. |
+| {tm_top_name_[position]} | Displays the name of the player at the selected position on **/token top**. |
+| {tm_top_tokens_[position]} | Displays the token balance of the player at the selected position on **/token top**. |
