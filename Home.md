@@ -16,26 +16,15 @@ A. See [Placeholders](https://github.com/Realizedd/TokenManager/wiki/Placeholder
 
 **Q. Can I make an item only purchasable once?**
 
-A. Yes, you can. Follow the steps below.
+A. Yes. Simply add the cancel permission (`tokenmanager.cancel.[shop]-[slot]`) for the slot on purchase.
 
-1. Set `use-permission: true` for the item.
+**PermissionsEx** example:
 ```yaml
-items:
-  '1':
-    displayed: 373:16421 1 name:&dSPlash_Potion_of_Healing
-    cost: 5
-    commands:
-      - 'give %player% 373:16421 1 name:&dSplash_Potion_of_Healing'
-    use-permission: true
+      '1':
+        displayed: STONE 32 name:&3Stone_(x32) lore:&dBalance:_%tokens%_Tokens|&aPrice:_%price%_Tokens
+        cost: 20
+        message: '&bTM &8» &7Thanks for your purchase, %player%! &c-%price% tokens'
+        commands:
+        - 'give %player% STONE 32'
+        - 'pex user %player% add tokenmanager.cancel.testshop-1'
 ```
-2. Add `tokenmanager.use.[shop name]-[slot id]` to your default group's permissions.
-```yaml
-permissions:
-- tokenmanager.use.testshop-1
-```
-3. Add `-tokenmanager.use.[shop name]-[slot id]` to 'commands'. In the example, **PermissionsEx** is used.
-```yaml
-commands:
-  - 'pex user %player% add -tokenmanager.use.testshop-1'
-```
-Done! When player purchases the item, their permission to purchase the item will be negated.
