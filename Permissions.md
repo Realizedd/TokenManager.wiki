@@ -15,5 +15,6 @@
 # Other permissions
 | Permission | Description |
 | ---------- | ----------- |
-| tokenmanager.use.shop.[name] | If a shop has `use-permission` enabled, this permission is required to access the shop. |
-| tokenmanager.use.shop.[name]-[slot] | If a shop item has `use-permission` enabled, this permission is required to purchase the item. |
+| tokenmanager.use.shop.[shop name] | If a shop has `use-permission` enabled, this permission is required to access the shop. |
+| tokenmanager.use.shop.[shop name]-[slot] | If a shop item has `use-permission` enabled, this permission is required to purchase the item. |
+| tokenmanager.cancel.[shop name]-[slot] | Player with this permission will not be able to purchase item at slot in the given shop. |
