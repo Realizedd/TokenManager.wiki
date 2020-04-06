@@ -1,5 +1,5 @@
 # TokenManager Wiki
-Welcome to the wiki of TokenManager.
+Welcome to the wiki of [TokenManager](https://www.spigotmc.org/resources/tokenmanager.8610/).
 
 ### Frequently Asked Questions
 
